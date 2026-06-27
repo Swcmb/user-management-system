@@ -1,4 +1,4 @@
-FROM tomcat:9-jdk8-openjdk
+FROM tomcat:9.0-jdk8-openjdk
 
 ENV JAVA_OPTS="-Dfile.encoding=UTF-8"
 ENV LANG=C.UTF-8
